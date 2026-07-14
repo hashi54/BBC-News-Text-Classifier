@@ -1,0 +1,9 @@
+scikit-learn==1.4.2
+joblib
+nltk
+streamlit
+transformers==4.37.2
+tensorflow==2.15.0
+tensorflow-hub==0.16.0
+pandas==2.2.2
+numpy==1.26.4
